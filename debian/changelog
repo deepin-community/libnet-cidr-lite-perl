@@ -1,3 +1,21 @@
+libnet-cidr-lite-perl (0.22-3) unstable; urgency=medium
+
+  * Team upload.
+  * CVE-2026-40198: Reject invalid uncompressed IPv6
+  * CVE-2026-40198: Add tests
+  * CVE-2026-40199: Fix IPv4 mapped IPv6 packed length
+  * CVE-2026-40199: Add tests
+
+ -- Salvatore Bonaccorso <carnil@debian.org>  Sat, 11 Apr 2026 10:20:46 +0200
+
+libnet-cidr-lite-perl (0.22-2) unstable; urgency=medium
+
+  [ Debian Janitor ]
+  * Update standards version to 4.6.1, no changes needed.
+  * Apply multi-arch hints. + libnet-cidr-lite-perl: Add Multi-Arch: foreign.
+
+ -- Jelmer Vernooĳ <jelmer@debian.org>  Sat, 19 Nov 2022 14:11:56 +0000
+
 libnet-cidr-lite-perl (0.22-1) unstable; urgency=medium
 
   [ Debian Janitor ]
