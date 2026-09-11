@@ -1,3 +1,28 @@
+libnet-cidr-lite-perl (0.24-1) unstable; urgency=medium
+
+  * Team upload.
+  * Import upstream version 0.24.
+    - Security: (CVE-2026-45190) Reject Unicode digits and trailing newlines
+      in parser inputs.
+    - Security: (CVE-2026-45191) Reject zero-padded CIDR masks.
+
+ -- Salvatore Bonaccorso <carnil@debian.org>  Mon, 11 May 2026 14:01:00 +0200
+
+libnet-cidr-lite-perl (0.23-1) unstable; urgency=medium
+
+  * Import upstream version 0.23.
+  * Add debian/upstream/metadata.
+  * Drop all patches.
+    The patches, containing fixes and tests for CVE-2026-40199 and
+    CVE-2026-40198, were taken from commits in the upstream Git repo, which
+    are now included in this release.
+  * Update years of packaging copyright.
+  * Declare compliance with Debian Policy 4.7.4.
+  * Remove «Rules-Requires-Root: no», which is the current default.
+  * Remove «Priority: optional», which is the current default.
+
+ -- gregor herrmann <gregoa@debian.org>  Wed, 06 May 2026 14:48:06 +0200
+
 libnet-cidr-lite-perl (0.22-3) unstable; urgency=medium
 
   * Team upload.

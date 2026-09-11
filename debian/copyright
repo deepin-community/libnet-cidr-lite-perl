@@ -10,7 +10,7 @@ License: Artistic or GPL-1+
 Files: debian/*
 Copyright: 2004, Chip Salzenberg <chip@debian.org>
  2006, Niko Tyni <ntyni@iki.fi>
- 2008-2021, gregor herrmann <gregoa@debian.org>
+ 2008-2026, gregor herrmann <gregoa@debian.org>
  2010, Chris Butler <chrisb@debian.org>
 License: Artistic or GPL-1+
 Comment: It is assumed that all contributors license their work under
