@@ -1,3 +1,19 @@
+libnet-cidr-lite-perl (0.22-3~deb13u2) trixie; urgency=medium
+
+  * Team upload.
+  * CVE-2026-45190: Reject Unicode digits and trailing newlines in parsers
+  * CVE-2026-45190: Add tests
+  * CVE-2026-45191: Reject zero-padded CIDR masks
+  * CVE-2026-45191: Add tests
+
+ -- Salvatore Bonaccorso <carnil@debian.org>  Sat, 27 Jun 2026 12:05:16 +0200
+
+libnet-cidr-lite-perl (0.22-3~deb13u1) trixie; urgency=medium
+
+  * Rebuild for trixie
+
+ -- Salvatore Bonaccorso <carnil@debian.org>  Sat, 11 Apr 2026 11:00:17 +0200
+
 libnet-cidr-lite-perl (0.22-3) unstable; urgency=medium
 
   * Team upload.
